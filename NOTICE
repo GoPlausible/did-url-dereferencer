@@ -1,0 +1,18 @@
+@thisdid/did-url-dereferencer
+Copyright 2026 GoPlausible
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This product includes test fixtures from the W3C DID Resolution test suite
+(https://github.com/w3c/did-resolution-test-suite): the draft DID URL
+dereferencing suite of pull request #20, commit
+6205e6ee238a1b9671d4bdaac587e9f78685815e, in conformance/pr20/fixtures/.
+They are used under the BSD 3-Clause License,
+Copyright (c) 2024, Digital Bazaar, Inc. (see conformance/pr20/LICENSE).
+The proposed vectors in conformance/proposed/ port those cases and reuse those
+fixtures, under the same license.
+
+The specs/ folder holds copies of the specifications and registries this
+implementation follows, each under its own license (see specs/README.md). The
+W3C and WHATWG documents were printed to PDF from their official HTML,
+retrieved on 2026-12-09, with their content unchanged (see specs/README.md).

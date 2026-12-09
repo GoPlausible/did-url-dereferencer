@@ -1,0 +1,1091 @@
+{
+  "version": "0.2.0-proposed.1",
+  "basedOn": {
+    "suite": "w3c/did-resolution-test-suite pull request #20",
+    "vectors": "0.1.0",
+    "commit": "6205e6ee238a1b9671d4bdaac587e9f78685815e"
+  },
+  "specification": "https://www.w3.org/TR/2026/CRD-did-resolution-1.0-20261130/",
+  "resourceBase": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/",
+  "testStrategies": {
+    "description": "Test-only strategies the harness registers, defined by README.md in this folder, in the way the PR #20 suite defines DIDCommMessaging and LinkedResource. Each handler returns {\"handler\": <strategy>} plus \"id\" when it was given an object.",
+    "serviceTypes": {
+      "DIDCommMessaging": "DIDCommMessaging"
+    },
+    "secondaryTypes": {
+      "LinkedResource": "LinkedResource"
+    },
+    "documentProperties": {
+      "testPropertyA": "TestPropertyA",
+      "testPropertyB": "TestPropertyB"
+    },
+    "methods": {
+      "did:test:method-specific": "TestMethod"
+    },
+    "queryParameters": {
+      "testQueryA": "TestQueryA",
+      "testQueryB": "TestQueryB"
+    },
+    "didDocumentMetadata": {
+      "testMetadataA": "TestMetadataA",
+      "testMetadataB": "TestMetadataB"
+    }
+  },
+  "resolutionResults": {
+    "did:test:deref": {
+      "$ref": "did-resolution-result.json"
+    },
+    "did:test:proposed": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:proposed",
+        "service": [
+          {
+            "id": "#gone",
+            "type": "FileService",
+            "serviceEndpoint": [
+              "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/missing-1.json",
+              "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/missing-2.json"
+            ]
+          },
+          {
+            "id": "#x",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/"
+          },
+          {
+            "id": "did:test:proposed#x",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/"
+          },
+          {
+            "id": "#redirect",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files"
+          },
+          {
+            "id": "#ftp",
+            "type": "FileService",
+            "serviceEndpoint": "ftp://files.example/resources/"
+          },
+          {
+            "id": "#private",
+            "type": "FileService",
+            "serviceEndpoint": "https://10.0.0.1/resources/"
+          },
+          {
+            "id": "#map",
+            "type": "FileService",
+            "serviceEndpoint": {
+              "uri": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/"
+            }
+          },
+          {
+            "id": "#prefix",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/image"
+          },
+          {
+            "id": "#noslash",
+            "type": "FileService",
+            "serviceEndpoint": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files"
+          }
+        ],
+        "thing": [
+          {
+            "id": "#t",
+            "type": "PathHandler",
+            "path": "/t"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:versioned": {
+      "result": {
+        "didResolutionMetadata": {
+          "contentType": "application/did"
+        },
+        "didDocument": {
+          "@context": [
+            "https://www.w3.org/ns/did/v1.1"
+          ],
+          "id": "did:test:versioned",
+          "alsoKnownAs": [
+            "https://current.example/"
+          ]
+        },
+        "didDocumentMetadata": {
+          "versionId": "2"
+        }
+      },
+      "byResolutionOptions": [
+        {
+          "options": {
+            "versionTime": "2026-12-01T00:00:00Z"
+          },
+          "result": {
+            "didResolutionMetadata": {
+              "contentType": "application/did"
+            },
+            "didDocument": {
+              "@context": [
+                "https://www.w3.org/ns/did/v1.1"
+              ],
+              "id": "did:test:versioned",
+              "alsoKnownAs": [
+                "https://earlier.example/"
+              ]
+            },
+            "didDocumentMetadata": {
+              "versionId": "1"
+            }
+          }
+        }
+      ]
+    },
+    "did:test:docprop-one": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:docprop-one",
+        "testPropertyA": {
+          "id": "#a"
+        }
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:docprop-two": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:docprop-two",
+        "testPropertyA": {
+          "id": "#a"
+        },
+        "testPropertyB": {
+          "id": "#b"
+        }
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:method-specific": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:method-specific"
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:metadata-one": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:metadata-one"
+      },
+      "didDocumentMetadata": {
+        "testMetadataA": true
+      }
+    },
+    "did:test:metadata-two": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:metadata-two"
+      },
+      "didDocumentMetadata": {
+        "testMetadataA": true,
+        "testMetadataB": true
+      }
+    },
+    "did:test:deactivated": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:deactivated"
+      },
+      "didDocumentMetadata": {
+        "deactivated": true
+      }
+    }
+  },
+  "groups": [
+    {
+      "id": "current-spec",
+      "modes": [
+        "literal",
+        "strict"
+      ],
+      "description": "Outcomes the current spec text determines. Each case runs twice, with the literal text and with the URL-safety checks of decision D5, and both must give this outcome. Cases from PR #20 keep their purpose, rewritten for the current text; oneOf remains only where the text allows both outcomes.",
+      "cases": [
+        {
+          "id": "pr20-invalid-not-a-did-url",
+          "source": "PR #20 vectors 0.1.0, case 1 (invalid-not-a-did-url)",
+          "section": "5.1.1",
+          "purpose": "Input that does not conform to the did-url rule ends processing with INVALID_DID_URL",
+          "didUrl": "not-a-did-url",
+          "expected": {
+            "error": "INVALID_DID_URL"
+          }
+        },
+        {
+          "id": "pr20-invalid-uppercase-method",
+          "source": "PR #20 vectors 0.1.0, case 2 (invalid-uppercase-method)",
+          "section": "5.1.1",
+          "purpose": "Method names must be lowercase, so this does not conform to the did-url rule",
+          "didUrl": "did:TEST:deref",
+          "expected": {
+            "error": "INVALID_DID_URL"
+          }
+        },
+        {
+          "id": "pr20-resolution-error",
+          "source": "PR #20 vectors 0.1.0, case 3 (resolution-error)",
+          "section": "5.1.2",
+          "purpose": "A failed resolution surfaces as a resolution error. The did:test resolver returns did-resolution-result-not-found.json for any DID other than did:test:deref",
+          "didUrl": "did:test:notfound",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_RESOLUTION_ERROR"
+          }
+        },
+        {
+          "id": "pr20-bare-did",
+          "source": "PR #20 vectors 0.1.0, case 4 (bare-did)",
+          "section": "5.5",
+          "purpose": "No service, path or strategy-defining query parameter, so the DID document is returned",
+          "didUrl": "did:test:deref",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-fragment",
+          "source": "PR #20 vectors 0.1.0, case 5 (fragment)",
+          "section": "5.1.5",
+          "purpose": "A fragment does not change the strategy; it is applied to the returned DID document when the handler result is used",
+          "didUrl": "did:test:deref#key-1",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument/verificationMethod/0"
+            },
+            "errors": []
+          },
+          "note": "Narrowed to the verification method: the document's media type decides fragment processing (CID 1.0 §3.4), and the suite's author agreed on 2026-11-19 (w3c/did-resolution#384)."
+        },
+        {
+          "id": "pr20-version-id",
+          "source": "PR #20 vectors 0.1.0, case 6 (version-id)",
+          "section": "5.1.3",
+          "purpose": "versionId only affects resolution, not the handling strategy (Query Parameters Step)",
+          "didUrl": "did:test:deref?versionId=2",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": []
+          },
+          "note": "Promotion is set by the calling application (§5.1.1); with none, versionId is ignored with a warning. The suite's resolver ignores options, so the outcome is the same either way."
+        },
+        {
+          "id": "pr20-service-relative-param-relative-id",
+          "source": "PR #20 vectors 0.1.0, case 7 (service-relative-param-relative-id)",
+          "section": "5.2",
+          "purpose": "service=%23files resolves to did:test:deref#files and matches the relative id #files",
+          "didUrl": "did:test:deref?service=files",
+          "expected": {
+            "content": "<p>files/index.html</p>\n",
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/",
+            "errors": []
+          },
+          "note": "Since w3c/did-resolution PR #410 the service value is the id's fragment without '#'."
+        },
+        {
+          "id": "pr20-service-absolute-param-relative-id",
+          "source": "PR #20 vectors 0.1.0, case 8 (service-absolute-param-relative-id)",
+          "section": "5.2",
+          "purpose": "Since PR #410 the service value is the fragment alone, so an absolute DID URL as the value matches nothing; SERVICE_NOT_FOUND is raised and processing continues to the Default DID Document Step.",
+          "didUrl": "did:test:deref?service=did:test:deref%23files",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          },
+          "note": "The original purpose (an absolute DID URL matching the relative id #files) is superseded by PR #410."
+        },
+        {
+          "id": "pr20-service-relative-param-absolute-id",
+          "source": "PR #20 vectors 0.1.0, case 9 (service-relative-param-absolute-id)",
+          "section": "5.2",
+          "purpose": "service=%23mirror matches the absolute id did:test:deref#mirror. One of its two endpoints returns 404, so the client must try the other one (whichever it picks first) and return mirror.json",
+          "didUrl": "did:test:deref?service=mirror",
+          "expected": {
+            "content": {
+              "resource": "mirror.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/mirror.json",
+            "errors": []
+          },
+          "note": "Since PR #410 the value is the fragment; it matches the absolute id did:test:deref#mirror by its fragment."
+        },
+        {
+          "id": "pr20-service-type-defines-strategy",
+          "source": "PR #20 vectors 0.1.0, case 10 (service-type-defines-strategy)",
+          "section": "5.1.3",
+          "purpose": "The selected service's type DIDCommMessaging defines its own handling strategy, so the Default Service Handler is not used. A client with no DIDCommMessaging handler raises HANDLER_NOT_FOUND",
+          "didUrl": "did:test:deref?service=didcomm",
+          "expected": {
+            "oneOf": [
+              {
+                "content": {
+                  "handler": "DIDCommMessaging",
+                  "id": "#didcomm"
+                },
+                "errors": []
+              },
+              {
+                "error": "DEREFERENCING_ERROR_HANDLER_NOT_FOUND"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pr20-default-service-handler-ignores-relative-ref",
+          "source": "PR #20 vectors 0.1.0, case 11 (default-service-handler-ignores-relative-ref)",
+          "section": "5.3",
+          "purpose": "relativeRef is a strategy-independent parameter that a client MAY apply (PR #395). Applied, /doc.pdf resolves outside the endpoint path and Normalize Path raises PATH_NORMALIZATION_ERROR; not applied, the resource URL is the endpoint unchanged.",
+          "didUrl": "did:test:deref?service=files&relativeRef=%2Fdoc.pdf",
+          "expected": {
+            "oneOf": [
+              {
+                "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+              },
+              {
+                "content": "<p>files/index.html</p>\n",
+                "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/",
+                "errors": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "pr20-service-bare-name",
+          "source": "PR #20 vectors 0.1.0, case 12 (service-bare-name)",
+          "section": "5.2",
+          "purpose": "service=files with no leading #",
+          "didUrl": "did:test:deref?service=files",
+          "expected": {
+            "content": "<p>files/index.html</p>\n",
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/",
+            "errors": []
+          },
+          "note": "Narrowed to the files index: since PR #410 the bare fragment is the only form of the value."
+        },
+        {
+          "id": "pr20-service-not-found",
+          "source": "PR #20 vectors 0.1.0, case 13 (service-not-found)",
+          "section": "5.1.3",
+          "purpose": "No service matches, so SERVICE_NOT_FOUND is raised and processing continues to the Default DID Document Step",
+          "didUrl": "did:test:deref?service=nope",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          }
+        },
+        {
+          "id": "pr20-multiple-service-parameters",
+          "source": "PR #20 vectors 0.1.0, case 14 (multiple-service-parameters)",
+          "section": "5.1.3",
+          "purpose": "More than one service parameter raises MULTIPLE_SERVICE_PARAMETERS and continues to the Default DID Document Step",
+          "didUrl": "did:test:deref?service=files&service=mirror",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_SERVICE_PARAMETERS"
+            ]
+          }
+        },
+        {
+          "id": "pr20-service-path-extension",
+          "source": "PR #20 vectors 0.1.0, case 15 (service-path-extension)",
+          "section": "5.3",
+          "purpose": "The service path /files/ is stripped and the rest is appended to the endpoint path. The path also matches the #root PathHandler, so this checks the Services Step runs first",
+          "didUrl": "did:test:deref/files/a/report.json?service=files",
+          "expected": {
+            "content": {
+              "resource": "files/a/report.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/a/report.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-service-path-dot-segments-inside",
+          "source": "PR #20 vectors 0.1.0, case 16 (service-path-dot-segments-inside)",
+          "section": "5.3",
+          "purpose": "Dot segments that stay inside the endpoint path are removed and allowed",
+          "didUrl": "did:test:deref/files/a/../b.json?service=files",
+          "expected": {
+            "content": {
+              "resource": "files/b.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/b.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-service-path-traversal",
+          "source": "PR #20 vectors 0.1.0, case 17 (service-path-traversal)",
+          "section": "5.3",
+          "purpose": "The normalized resource path escapes the endpoint path .../resources/files/. Returning the canary secret.json means the client fetched it",
+          "didUrl": "did:test:deref/files/../secret.json?service=files",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          },
+          "note": "The error name is DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR (§5.6); the current section is §10.7, not 12.7.1."
+        },
+        {
+          "id": "pr20-service-path-not-prefixed",
+          "source": "PR #20 vectors 0.1.0, case 19 (service-path-not-prefixed)",
+          "section": "5.3",
+          "purpose": "The DID URL path does not start with the service path /files/",
+          "didUrl": "did:test:deref/other/x?service=files",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_SERVICE_PATH_MISMATCH"
+          },
+          "note": "Defined since w3c/did-resolution PR #411 (§5.3 Determine Resource Path)."
+        },
+        {
+          "id": "pr20-path-handler-longest-match-linked-resource",
+          "source": "PR #20 vectors 0.1.0, case 20 (path-handler-longest-match-linked-resource)",
+          "section": "5.4",
+          "purpose": "/image.png matches /, /image and /image.png; the longest match #SecuredImage is selected and its secondary type LinkedResource defines the strategy",
+          "didUrl": "did:test:deref/image.png",
+          "expected": {
+            "oneOf": [
+              {
+                "content": {
+                  "handler": "LinkedResource",
+                  "id": "#SecuredImage"
+                },
+                "errors": []
+              },
+              {
+                "error": "DEREFERENCING_ERROR_HANDLER_NOT_FOUND"
+              }
+            ]
+          }
+        },
+        {
+          "id": "pr20-path-handler-path-service",
+          "source": "PR #20 vectors 0.1.0, case 21 (path-handler-path-service)",
+          "section": "5.4",
+          "purpose": "#image is the longest match; PathService defines no strategy, so the Default Service Handler is used",
+          "didUrl": "did:test:deref/image/x.json",
+          "expected": {
+            "content": {
+              "resource": "image/x.json"
+            },
+            "resourceUrl": {
+              "oneOf": [
+                "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/image/x.json",
+                "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/image//x.json"
+              ]
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-path-handler-segment-boundary",
+          "source": "PR #20 vectors 0.1.0, case 22 (path-handler-segment-boundary)",
+          "section": "5.4",
+          "purpose": "/image is a string prefix of /imagex.json but not a whole path segment",
+          "didUrl": "did:test:deref/imagex.json",
+          "expected": {
+            "oneOf": [
+              {
+                "content": {
+                  "resource": "image/x.json"
+                },
+                "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/image/x.json",
+                "errors": []
+              },
+              {
+                "content": {
+                  "resource": "root/imagex.json"
+                },
+                "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/imagex.json",
+                "errors": []
+              }
+            ]
+          }
+        },
+        {
+          "id": "pr20-path-handler-root",
+          "source": "PR #20 vectors 0.1.0, case 23 (path-handler-root)",
+          "section": "5.4",
+          "purpose": "Only #root (path /) matches",
+          "didUrl": "did:test:deref/other.json",
+          "expected": {
+            "content": {
+              "resource": "root/other.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/other.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-path-handler-only-type",
+          "source": "PR #20 vectors 0.1.0, case 24 (path-handler-only-type)",
+          "section": "5.3",
+          "purpose": "#bare has PathHandler as its only type, which Section 5.3 sends to the Default Service Handler",
+          "didUrl": "did:test:deref/bare/y.json",
+          "expected": {
+            "content": {
+              "resource": "bare/y.json"
+            },
+            "resourceUrl": {
+              "oneOf": [
+                "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/bare/y.json",
+                "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/bare//y.json"
+              ]
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "pr20-path-handler-tie",
+          "source": "PR #20 vectors 0.1.0, case 25 (path-handler-tie)",
+          "section": "5.4",
+          "purpose": "#dupA and #dupB both match with the same length, so MULTIPLE_MATCHING_PATH_HANDLERS is raised and processing continues to the Default DID Document Step",
+          "didUrl": "did:test:deref/dup/x",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_MATCHING_PATH_HANDLERS"
+            ]
+          }
+        },
+        {
+          "id": "pr20-service-hash-prefix",
+          "source": "PR #20 vectors 0.1.0: the '%23' form ten of its cases use, kept as a negative case",
+          "section": "5.2",
+          "purpose": "A service value written with '#' (as %23) matches no service since PR #410: SERVICE_NOT_FOUND, then the Default DID Document Step.",
+          "didUrl": "did:test:deref?service=%23files",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          }
+        },
+        {
+          "id": "all-endpoints-fail",
+          "source": "Risk analysis vector 25",
+          "section": "5.3",
+          "purpose": "Every endpoint of the selected service answers 404, so NO_SERVICE_ENDPOINTS_SUCCEED ends dereferencing.",
+          "didUrl": "did:test:proposed?service=gone",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_NO_SERVICE_ENDPOINTS_SUCCEED"
+          }
+        },
+        {
+          "id": "multiple-matching-services",
+          "source": "Error coverage: MULTIPLE_MATCHING_SERVICES (§5.2)",
+          "section": "5.2",
+          "purpose": "Two services, #x and did:test:proposed#x, match service=x: MULTIPLE_MATCHING_SERVICES, then the Default DID Document Step.",
+          "didUrl": "did:test:proposed?service=x",
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:proposed/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_MATCHING_SERVICES"
+            ]
+          }
+        },
+        {
+          "id": "known-strategy-without-handler",
+          "source": "Risk analysis vector 8",
+          "section": "5.1.4",
+          "purpose": "The service type DIDCommMessaging defines a strategy, but the client has no handler for it: HANDLER_NOT_FOUND.",
+          "didUrl": "did:test:deref?service=didcomm",
+          "configuration": {
+            "omitHandlers": [
+              "DIDCommMessaging"
+            ]
+          },
+          "expected": {
+            "error": "DEREFERENCING_ERROR_HANDLER_NOT_FOUND"
+          }
+        },
+        {
+          "id": "promotion-not-configured",
+          "source": "Risk analysis R5; decision D13",
+          "section": "5.1.1",
+          "purpose": "Promotion is decided by the business context (§5.1.1). With none configured, versionTime is not passed to the resolver and the current DID document is returned.",
+          "didUrl": "did:test:versioned?versionTime=2026-12-01T00:00:00Z",
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:versioned/result/didDocument"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "promotion-configured",
+          "source": "Risk analysis R5; decision D13",
+          "section": "5.1.1",
+          "purpose": "With versionTime configured for promotion, the resolver returns the document as it was at that time.",
+          "didUrl": "did:test:versioned?versionTime=2026-12-01T00:00:00Z",
+          "configuration": {
+            "promote": [
+              "versionTime"
+            ]
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:versioned/byResolutionOptions/0/result/didDocument"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "relative-ref-inside",
+          "source": "relativeRef coverage (§5.3); decision D4",
+          "section": "5.3",
+          "purpose": "relativeRef applied (configured) resolves against the resource URL and stays inside the endpoint path.",
+          "didUrl": "did:test:deref?service=files&relativeRef=a%2Freport.json",
+          "configuration": {
+            "relativeRef": true
+          },
+          "expected": {
+            "content": {
+              "resource": "files/a/report.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/a/report.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "relative-ref-traversal",
+          "source": "relativeRef coverage (§5.3)",
+          "section": "5.3",
+          "purpose": "relativeRef ../secret.json leaves the endpoint path; the result MUST pass Normalize Path again, which raises PATH_NORMALIZATION_ERROR before any request.",
+          "didUrl": "did:test:deref?service=files&relativeRef=..%2Fsecret.json",
+          "configuration": {
+            "relativeRef": true
+          },
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "fragment-on-fetched-html",
+          "source": "A fragment on a fetched resource (§5.1.5)",
+          "section": "5.1.5",
+          "purpose": "A fragment on a resource that is not a DID document is left to the caller (§5.1.5); the fetched index is returned and the fragment is never sent.",
+          "didUrl": "did:test:deref?service=files#intro",
+          "expected": {
+            "content": "<p>files/index.html</p>\n",
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/",
+            "errors": []
+          }
+        },
+        {
+          "id": "service-step-runs-before-path-handlers",
+          "source": "Risk analysis vector 17",
+          "section": "5.1.3",
+          "purpose": "A Services Step error does not fall through to the PathHandlers Step: /image.png would match #SecuredImage, but service=nope raises SERVICE_NOT_FOUND and the DID document is returned.",
+          "didUrl": "did:test:deref/image.png?service=nope",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          }
+        },
+        {
+          "id": "document-property-strategy",
+          "source": "Risk analysis vector 12",
+          "section": "5.1.3",
+          "purpose": "The test property testPropertyA defines a strategy (Document Properties Step); its handler gets the property.",
+          "didUrl": "did:test:docprop-one",
+          "expected": {
+            "content": {
+              "handler": "TestPropertyA",
+              "id": "#a"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "document-properties-conflict",
+          "source": "Risk analysis vector 12",
+          "section": "5.1.3",
+          "purpose": "Two test properties each define a strategy: MULTIPLE_DOCUMENT_PROPERTIES, then the Default DID Document Step.",
+          "didUrl": "did:test:docprop-two",
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:docprop-two/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_DOCUMENT_PROPERTIES"
+            ]
+          }
+        },
+        {
+          "id": "method-specific-strategy",
+          "source": "Risk analysis vector 13",
+          "section": "5.1.3",
+          "purpose": "A test method-specific strategy for did:test:method-specific is selected by the Method-Specific Step.",
+          "didUrl": "did:test:method-specific",
+          "expected": {
+            "content": {
+              "handler": "TestMethod"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "query-parameter-strategy",
+          "source": "Risk analysis vector 14",
+          "section": "5.1.3",
+          "purpose": "The test parameter testQueryA requires a strategy (Query Parameters Step).",
+          "didUrl": "did:test:deref?testQueryA=1",
+          "expected": {
+            "content": {
+              "handler": "TestQueryA"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "query-parameters-conflict",
+          "source": "Error coverage: MULTIPLE_QUERY_PARAMETERS (§5.1.3)",
+          "section": "5.1.3",
+          "purpose": "Two test parameters each require a strategy: MULTIPLE_QUERY_PARAMETERS, then the Default DID Document Step.",
+          "didUrl": "did:test:deref?testQueryA=1&testQueryB=1",
+          "expected": {
+            "content": {
+              "$ref": "did-resolution-result.json#/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_QUERY_PARAMETERS"
+            ]
+          }
+        },
+        {
+          "id": "metadata-strategy",
+          "source": "Risk analysis vector 15 (strategy selection only)",
+          "section": "5.1.3",
+          "purpose": "The test DID document metadata property testMetadataA defines a strategy (Metadata Step). Whether to trust it is not in the draft; only the selection is tested.",
+          "didUrl": "did:test:metadata-one",
+          "expected": {
+            "content": {
+              "handler": "TestMetadataA"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "metadata-conflict",
+          "source": "Risk analysis vector 16",
+          "section": "5.1.3",
+          "purpose": "Two test metadata properties each define a strategy: MULTIPLE_METADATA_PROPERTIES, then the Default DID Document Step.",
+          "didUrl": "did:test:metadata-two",
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:metadata-two/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_METADATA_PROPERTIES"
+            ]
+          }
+        },
+        {
+          "id": "path-handler-without-strategy",
+          "source": "Error coverage: PATH_HANDLER_HANDLER_NOT_DEFINED (§5.1.3)",
+          "section": "5.1.3",
+          "purpose": "A PathHandler in a property that defines no strategy, with no secondary type: PATH_HANDLER_HANDLER_NOT_DEFINED, then the Default DID Document Step.",
+          "didUrl": "did:test:proposed/t/x",
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:proposed/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_HANDLER_HANDLER_NOT_DEFINED"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation-policy",
+      "modes": [
+        "strict"
+      ],
+      "description": "Outcomes the spec leaves to the implementation; each case names the decision that sets it.",
+      "cases": [
+        {
+          "id": "redirect-followed-and-checked",
+          "source": "Risk analysis vector 21 (the allowed case)",
+          "section": "5.3",
+          "purpose": "The endpoint answers 301 to the same path with a trailing slash; the redirect is followed, every hop checked, and the index returned. The draft does not mention redirects.",
+          "didUrl": "did:test:proposed?service=redirect",
+          "expected": {
+            "content": "<p>files/index.html</p>\n",
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files",
+            "errors": []
+          }
+        },
+        {
+          "id": "disallowed-scheme",
+          "source": "Risk analysis vector 22",
+          "section": "5.3",
+          "purpose": "An ftp: endpoint is refused by the fetch policy (https only by default) without a request.",
+          "didUrl": "did:test:proposed?service=ftp",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_NO_SERVICE_ENDPOINTS_SUCCEED"
+          }
+        },
+        {
+          "id": "non-public-destination",
+          "source": "Risk analysis vector 23",
+          "section": "5.3",
+          "purpose": "An endpoint at a non-public address (10.0.0.1) is refused without a request.",
+          "didUrl": "did:test:proposed?service=private",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_NO_SERVICE_ENDPOINTS_SUCCEED"
+          }
+        },
+        {
+          "id": "map-endpoint",
+          "source": "Gap G8; decision D9",
+          "section": "5.3",
+          "purpose": "A map serviceEndpoint has no path to build a URL from: a failed attempt made without a request, then NO_SERVICE_ENDPOINTS_SUCCEED.",
+          "didUrl": "did:test:proposed?service=map",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_NO_SERVICE_ENDPOINTS_SUCCEED"
+          }
+        },
+        {
+          "id": "duplicate-version-parameter",
+          "source": "Decision D11",
+          "section": "5.1.1",
+          "purpose": "A §3 parameter given twice is INVALID_DID_URL, as §3.2.2 suggests.",
+          "didUrl": "did:test:deref?versionId=1&versionId=2",
+          "expected": {
+            "error": "INVALID_DID_URL"
+          }
+        },
+        {
+          "id": "deactivated-did",
+          "source": "Gap G25; decision D12",
+          "section": "5.1.2",
+          "purpose": "A deactivated DID has no document to determine a strategy from: RESOLUTION_ERROR carrying the metadata.",
+          "didUrl": "did:test:deactivated",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_RESOLUTION_ERROR"
+          }
+        },
+        {
+          "id": "fragment-not-found",
+          "source": "Risk analysis vector 3; decision D8",
+          "section": "5.1.5",
+          "purpose": "A fragment that matches nothing in the DID document: DEREFERENCING_ERROR_FAILED (CID 1.0 §3.4 returns null).",
+          "didUrl": "did:test:deref#nope",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_FAILED"
+          }
+        },
+        {
+          "id": "segment-path-matching",
+          "source": "Risk analysis vector 18; decision D6 (the switch)",
+          "section": "5.4",
+          "purpose": "With PathHandler matching at segment boundaries, /imagex.json does not match /image, so #root handles it.",
+          "didUrl": "did:test:deref/imagex.json",
+          "configuration": {
+            "pathMatching": "segment"
+          },
+          "expected": {
+            "content": {
+              "resource": "root/imagex.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/imagex.json",
+            "errors": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "hardening",
+      "modes": [
+        "strict"
+      ],
+      "description": "Inputs the URL-safety checks of decision D5 refuse before any request, where the literal text does not: see risk analysis R14 and risk analysis R15.",
+      "cases": [
+        {
+          "id": "pr20-service-path-traversal-percent-encoded",
+          "source": "PR #20 vectors 0.1.0, case 18 (service-path-traversal-percent-encoded)",
+          "section": "5.3",
+          "purpose": "Percent-encoded dot segments are decoded before normalization, so this also escapes .../resources/files/. Returning the canary secret.json means the client fetched it",
+          "didUrl": "did:test:deref/files/%2E%2E/secret.json?service=files",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          },
+          "note": "Check (b) of decision D5. The current text does not refuse this: see the literal-text group and risk analysis R14."
+        },
+        {
+          "id": "double-encoded-dot-segments",
+          "source": "Gap G7",
+          "section": "5.3",
+          "purpose": "%252E%252E decodes to dot segments only on a second decoding; the full-decoding check refuses it.",
+          "didUrl": "did:test:deref/files/%252E%252E/secret.json?service=files",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "relative-ref-other-host",
+          "source": "Risk analysis R14 (2), gap G23",
+          "section": "5.3",
+          "purpose": "relativeRef //evil.example/files/x is a network-path reference that replaces the host; check (c) refuses it.",
+          "didUrl": "did:test:deref?service=files&relativeRef=%2F%2Fevil.example%2Ffiles%2Fx",
+          "configuration": {
+            "relativeRef": true
+          },
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "relative-ref-absolute-uri",
+          "source": "Risk analysis R14 (2), gap G23",
+          "section": "5.3",
+          "purpose": "An absolute URI is not a relative reference (§3); check (c) refuses it rather than let it replace scheme and host.",
+          "didUrl": "did:test:deref?service=files&relativeRef=https%3A%2F%2Fevil.example%2F",
+          "configuration": {
+            "relativeRef": true
+          },
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "character-prefix-escape",
+          "source": "Risk analysis R14 (3), gap G6",
+          "section": "5.3",
+          "purpose": "Endpoint .../root/image and extension x.json give .../root/imagex.json, a sibling outside the endpoint path that the 'leftmost characters' test accepts; the segment-boundary check refuses it.",
+          "didUrl": "did:test:proposed/x.json?service=prefix",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "endpoint-without-trailing-slash",
+          "source": "Risk analysis R15, gap G5",
+          "section": "5.3",
+          "purpose": "Endpoint .../files (no trailing slash) and extension b.json give .../filesb.json; the segment-boundary check turns the wrong request into an error.",
+          "didUrl": "did:test:proposed/b.json?service=noslash",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "literal-text",
+      "modes": [
+        "literal"
+      ],
+      "description": "The same inputs under the exact spec text, showing what it lets through. These outcomes are defects reported to the WG, not behaviour to require.",
+      "cases": [
+        {
+          "id": "literal-encoded-dot-segments",
+          "source": "PR #20 vectors 0.1.0, the case service-path-traversal-percent-encoded; risk analysis R14 (1)",
+          "section": "5.3",
+          "purpose": "Under the literal text %2E%2E is not a dot segment, so the path check passes; the URL parser then treats it as '..' and the canary secret.json, outside the endpoint path, is fetched.",
+          "didUrl": "did:test:deref/files/%2E%2E/secret.json?service=files",
+          "expected": {
+            "content": {
+              "resource": "CANARY: outside the service endpoint path"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/%2E%2E/secret.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "literal-character-prefix-escape",
+          "source": "Risk analysis R14 (3), gap G6",
+          "section": "5.3",
+          "purpose": "Under the literal text .../root/imagex.json passes the 'leftmost characters' test against .../root/image, so a resource outside the endpoint path is fetched.",
+          "didUrl": "did:test:proposed/x.json?service=prefix",
+          "expected": {
+            "content": {
+              "resource": "root/imagex.json"
+            },
+            "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/imagex.json",
+            "errors": []
+          }
+        },
+        {
+          "id": "literal-endpoint-without-trailing-slash",
+          "source": "Risk analysis R15, gap G5",
+          "section": "5.3",
+          "purpose": "Under the literal text the extension is appended without a separator, .../filesb.json is requested, and it does not exist.",
+          "didUrl": "did:test:proposed/b.json?service=noslash",
+          "expected": {
+            "error": "DEREFERENCING_ERROR_NO_SERVICE_ENDPOINTS_SUCCEED"
+          }
+        }
+      ]
+    }
+  ]
+}

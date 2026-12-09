@@ -1,0 +1,52 @@
+{
+  "basis": "DID Resolution v1.0, W3C Candidate Recommendation Draft 2026-11-30 (https://www.w3.org/TR/2026/CRD-did-resolution-1.0-20261130/), editor's draft commit 71af474, with this implementation's documented decisions (README.md, section 'Decisions where the spec is silent').",
+  "vectorsVersion": "0.1.0",
+  "note": "The expected outcome of every case in fixtures/did-urls.json under the current spec text, in the suite's expectation format. Cases 7-11 and 15-19 differ from vectors 0.1.0: since w3c/did-resolution PR #410 the service value is the fragment without '#', so '%23files' and 'did:test:deref%23files' match no service.",
+  "expected": {
+    "invalid-not-a-did-url": { "error": "INVALID_DID_URL" },
+    "invalid-uppercase-method": { "error": "INVALID_DID_URL" },
+    "resolution-error": { "error": "DEREFERENCING_ERROR_RESOLUTION_ERROR" },
+    "bare-did": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": [] },
+    "fragment": { "content": { "$ref": "did-resolution-result.json#/didDocument/verificationMethod/0" }, "errors": [] },
+    "version-id": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": [] },
+    "service-relative-param-relative-id": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-absolute-param-relative-id": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-relative-param-absolute-id": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-type-defines-strategy": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "default-service-handler-ignores-relative-ref": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-bare-name": {
+      "content": "<p>files/index.html</p>\n",
+      "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/files/",
+      "errors": []
+    },
+    "service-not-found": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "multiple-service-parameters": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_MULTIPLE_SERVICE_PARAMETERS"] },
+    "service-path-extension": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-path-dot-segments-inside": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-path-traversal": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-path-traversal-percent-encoded": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "service-path-not-prefixed": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_SERVICE_NOT_FOUND"] },
+    "path-handler-longest-match-linked-resource": { "content": { "handler": "LinkedResource", "id": "#SecuredImage" }, "errors": [] },
+    "path-handler-path-service": {
+      "content": { "resource": "image/x.json" },
+      "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/image//x.json",
+      "errors": []
+    },
+    "path-handler-segment-boundary": {
+      "content": { "resource": "image/x.json" },
+      "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/image/x.json",
+      "errors": []
+    },
+    "path-handler-root": {
+      "content": { "resource": "root/other.json" },
+      "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/root/other.json",
+      "errors": []
+    },
+    "path-handler-only-type": {
+      "content": { "resource": "bare/y.json" },
+      "resourceUrl": "https://wip-abramson.github.io/did-resolution-test-suite/did-url-dereferencing/fixtures/resources/bare//y.json",
+      "errors": []
+    },
+    "path-handler-tie": { "content": { "$ref": "did-resolution-result.json#/didDocument" }, "errors": ["DEREFERENCING_ERROR_MULTIPLE_MATCHING_PATH_HANDLERS"] }
+  }
+}

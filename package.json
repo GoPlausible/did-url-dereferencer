@@ -1,0 +1,41 @@
+{
+  "name": "@thisdid/did-url-dereferencer",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Independent TypeScript implementation of W3C DID URL dereferencing (DID Resolution v1.0, \u00a75): a zero-dependency library, CLI and conformance harness for DID-enabled applications.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    }
+  },
+  "bin": {
+    "thisdid-dereference": "./lib/bin.js"
+  },
+  "files": [
+    "lib",
+    "LICENSE",
+    "NOTICE",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=24.22.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GoPlausible/did-url-dereferencer.git"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --test \"test/**/*.test.ts\"",
+    "conformance": "node conformance/pr20/run.ts",
+    "conformance:proposed": "node conformance/proposed/run.ts",
+    "check": "npm run typecheck && npm test && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
+  }
+}
