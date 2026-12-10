@@ -236,6 +236,652 @@
       "didDocumentMetadata": {
         "deactivated": true
       }
+    },
+    "did:test:i420-1": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-1",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-2": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-2",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-3": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-3",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-4": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-4",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-5": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-5",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-6": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-6",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-7": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-7",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-8": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-8",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images/",
+            "serviceEndpoint": "https://cdn.example/img/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-9": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-9",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images/",
+            "serviceEndpoint": "https://cdn.example/img/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-10": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-10",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-11": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-11",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "",
+            "serviceEndpoint": "https://empty.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-12": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-12",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "images",
+            "serviceEndpoint": "https://rel.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-13": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-13",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "serviceEndpoint": "https://none.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-14": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-14",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/whois",
+            "serviceEndpoint": "https://example.com/whois.vp"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-15": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-15",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/whois",
+            "serviceEndpoint": "https://example.com/whois.vp"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-16": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-16",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/docs",
+            "serviceEndpoint": "https://example.com/docs/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-17": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-17",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/docs",
+            "serviceEndpoint": "https://example.com/docs/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-18": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-18",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/docs",
+            "serviceEndpoint": "https://example.com/docs"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-19": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-19",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/img",
+            "serviceEndpoint": "https://example.com/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-20": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-20",
+        "service": [
+          {
+            "id": "#root",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          },
+          {
+            "id": "#images",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-21": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-21",
+        "service": [
+          {
+            "id": "#root",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          },
+          {
+            "id": "#images",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-22": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-22",
+        "service": [
+          {
+            "id": "#root",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          },
+          {
+            "id": "#images",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-23": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-23",
+        "service": [
+          {
+            "id": "#root",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          },
+          {
+            "id": "#images",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://cdn.example/img"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-24": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-24",
+        "service": [
+          {
+            "id": "#a",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://provider.example/storage/"
+          },
+          {
+            "id": "#b",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://other.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-25": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-25",
+        "service": [
+          {
+            "id": "#domains",
+            "type": "LinkedDomains",
+            "serviceEndpoint": "https://x.example"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-26": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-26",
+        "service": [
+          {
+            "id": "#custom",
+            "type": [
+              "PathHandler",
+              "Custom"
+            ],
+            "path": "/c",
+            "serviceEndpoint": "https://custom.example/files/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-27": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-27",
+        "service": [
+          {
+            "id": "#h",
+            "type": "PathHandler",
+            "path": "/m",
+            "serviceEndpoint": [
+              "https://a.example/",
+              "https://b.example/"
+            ]
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-28": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-28",
+        "service": []
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-29": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-29",
+        "service": [
+          {
+            "id": "#files",
+            "type": "PathHandler",
+            "path": "/",
+            "serviceEndpoint": "https://files.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-30": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-30",
+        "service": [
+          {
+            "id": "#files",
+            "type": "PathHandler",
+            "path": "/images",
+            "serviceEndpoint": "https://files.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
+    },
+    "did:test:i420-31": {
+      "didResolutionMetadata": {
+        "contentType": "application/did"
+      },
+      "didDocument": {
+        "@context": [
+          "https://www.w3.org/ns/did/v1.1"
+        ],
+        "id": "did:test:i420-31",
+        "service": [
+          {
+            "id": "#files",
+            "type": "PathHandler",
+            "serviceEndpoint": "https://files.example/"
+          }
+        ]
+      },
+      "didDocumentMetadata": {}
     }
   },
   "groups": [
@@ -1036,6 +1682,667 @@
           "didUrl": "did:test:proposed/b.json?service=noslash",
           "expected": {
             "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        }
+      ]
+    },
+    {
+      "id": "path-handling-issue-420",
+      "modes": [
+        "literal"
+      ],
+      "description": "The 31 path-handling cases of w3c/did-resolution#420, with the result the current spec text gives (the issue's 'Spec today' column), run with fetching off: the result lists the resource URLs that would be requested. expectedIfPr421Merges holds the issue's expected result, which open pull request w3c/did-resolution#421 proposes; these cases switch to it if that pull request merges.",
+      "cases": [
+        {
+          "id": "i420-case-1",
+          "source": "w3c/did-resolution#420, case 1",
+          "section": "5.3",
+          "purpose": "A root handler maps a path under / into the endpoint directory.",
+          "didUrl": "did:test:i420-1/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://provider.example/storage/images/logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://provider.example/storage/images/logo.png"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-2",
+          "source": "w3c/did-resolution#420, case 2",
+          "section": "5.3",
+          "purpose": "A root handler whose endpoint has no trailing slash: the current text appends without a separator.",
+          "didUrl": "did:test:i420-2/governance/issuers.json",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://provider.example/storagegovernance/issuers.json"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://provider.example/storage/governance/issuers.json"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-3",
+          "source": "w3c/did-resolution#420, case 3",
+          "section": "5.3",
+          "purpose": "The DID URL path / maps to the endpoint itself.",
+          "didUrl": "did:test:i420-3/",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://provider.example/storage/"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://provider.example/storage/"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-4",
+          "source": "w3c/did-resolution#420, case 4",
+          "section": "5.1.3",
+          "purpose": "A DID URL without a path returns the DID document.",
+          "didUrl": "did:test:i420-4",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-4/didDocument"
+            },
+            "errors": []
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-4/didDocument"
+            },
+            "errors": []
+          }
+        },
+        {
+          "id": "i420-case-5",
+          "source": "w3c/did-resolution#420, case 5",
+          "section": "5.3",
+          "purpose": "A non-root handler maps a path into its endpoint.",
+          "didUrl": "did:test:i420-5/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-6",
+          "source": "w3c/did-resolution#420, case 6",
+          "section": "5.3",
+          "purpose": "A DID URL path equal to the handler's path maps to the endpoint itself.",
+          "didUrl": "did:test:i420-6/images",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-7",
+          "source": "w3c/did-resolution#420, case 7",
+          "section": "5.4",
+          "purpose": "/imagesx against the handler path /images: the current text matches by characters.",
+          "didUrl": "did:test:i420-7/imagesx",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/imgx"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-7/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-8",
+          "source": "w3c/did-resolution#420, case 8",
+          "section": "5.3",
+          "purpose": "Handler path and endpoint both end with /.",
+          "didUrl": "did:test:i420-8/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-9",
+          "source": "w3c/did-resolution#420, case 9",
+          "section": "5.4",
+          "purpose": "A handler path with a trailing / does not match /images under the current text.",
+          "didUrl": "did:test:i420-9/images",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-9/didDocument"
+            },
+            "errors": []
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img/"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-10",
+          "source": "w3c/did-resolution#420, case 10",
+          "section": "5.3",
+          "purpose": "A handler path without / and an endpoint with /: the current text produces a double slash.",
+          "didUrl": "did:test:i420-10/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img//logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-11",
+          "source": "w3c/did-resolution#420, case 11",
+          "section": "5.4",
+          "purpose": "An empty handler path matches every path under the current text.",
+          "didUrl": "did:test:i420-11/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://empty.example//images/logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-11/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-12",
+          "source": "w3c/did-resolution#420, case 12",
+          "section": "5.4",
+          "purpose": "A handler path that does not start with / never matches.",
+          "didUrl": "did:test:i420-12/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-12/didDocument"
+            },
+            "errors": []
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-12/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-13",
+          "source": "w3c/did-resolution#420, case 13",
+          "section": "5.4",
+          "purpose": "A PathHandler without a path is not selected by path.",
+          "didUrl": "did:test:i420-13/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-13/didDocument"
+            },
+            "errors": []
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-13/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-14",
+          "source": "w3c/did-resolution#420, case 14",
+          "section": "5.3",
+          "purpose": "A path mapped to a single file.",
+          "didUrl": "did:test:i420-14/whois",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/whois.vp"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://example.com/whois.vp"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-15",
+          "source": "w3c/did-resolution#420, case 15",
+          "section": "5.4",
+          "purpose": "/whoisx against the handler path /whois: the current text matches by characters.",
+          "didUrl": "did:test:i420-15/whoisx",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/whois.vpx"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-15/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-16",
+          "source": "w3c/did-resolution#420, case 16",
+          "section": "5.3",
+          "purpose": "A path mapped to a folder.",
+          "didUrl": "did:test:i420-16/docs",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/docs/"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://example.com/docs/"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-17",
+          "source": "w3c/did-resolution#420, case 17",
+          "section": "5.3",
+          "purpose": "A sub-folder under a folder mapping: the current text produces a double slash.",
+          "didUrl": "did:test:i420-17/docs/sub/",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/docs//sub/"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://example.com/docs/sub/"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-18",
+          "source": "w3c/did-resolution#420, case 18",
+          "section": "5.3",
+          "purpose": "A trailing / in the DID URL path after the handler's path.",
+          "didUrl": "did:test:i420-18/docs/",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/docs/"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://example.com/docs"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-19",
+          "source": "w3c/did-resolution#420, case 19",
+          "section": "5.3",
+          "purpose": "Traversal to the sibling /imgx passes the current 'leftmost characters' check.",
+          "didUrl": "did:test:i420-19/img/x/../../imgx/a",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://example.com/imgx/a"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "error": "DEREFERENCING_ERROR_PATH_NORMALIZATION_ERROR"
+          }
+        },
+        {
+          "id": "i420-case-20",
+          "source": "w3c/did-resolution#420, case 20",
+          "section": "5.4",
+          "purpose": "Of two matching handlers, the longest match wins.",
+          "didUrl": "did:test:i420-20/images/logo.png",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img/logo.png"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-21",
+          "source": "w3c/did-resolution#420, case 21",
+          "section": "5.4",
+          "purpose": "A DID URL path equal to the longer handler's path.",
+          "didUrl": "did:test:i420-21/images",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/img"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://cdn.example/img"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-22",
+          "source": "w3c/did-resolution#420, case 22",
+          "section": "5.4",
+          "purpose": "/imagesx with handlers / and /images: the current text matches /images by characters.",
+          "didUrl": "did:test:i420-22/imagesx",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://cdn.example/imgx"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://provider.example/storage/imagesx"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-23",
+          "source": "w3c/did-resolution#420, case 23",
+          "section": "5.4",
+          "purpose": "Only the root handler matches.",
+          "didUrl": "did:test:i420-23/docs/readme",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://provider.example/storage/docs/readme"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://provider.example/storage/docs/readme"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-24",
+          "source": "w3c/did-resolution#420, case 24",
+          "section": "5.4",
+          "purpose": "Two handlers with the same path: MULTIPLE_MATCHING_PATH_HANDLERS.",
+          "didUrl": "did:test:i420-24/a",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-24/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_MATCHING_PATH_HANDLERS"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-24/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_MULTIPLE_MATCHING_PATH_HANDLERS"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-25",
+          "source": "w3c/did-resolution#420, case 25",
+          "section": "5.4",
+          "purpose": "A service that is not a PathHandler is never selected by path.",
+          "didUrl": "did:test:i420-25/a",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-25/didDocument"
+            },
+            "errors": []
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-25/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_PATH_NOT_HANDLED"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-26",
+          "source": "w3c/did-resolution#420, case 26",
+          "section": "5.3",
+          "purpose": "A PathHandler whose secondary type the application does not recognise goes to the Default Service Handler.",
+          "didUrl": "did:test:i420-26/c/y",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://custom.example/files//y"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://custom.example/files/y"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-27",
+          "source": "w3c/did-resolution#420, case 27",
+          "section": "5.3",
+          "purpose": "An array of endpoints: either may be tried first.",
+          "didUrl": "did:test:i420-27/m/y",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://a.example//y",
+              "https://b.example//y"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://a.example/y",
+              "https://b.example/y"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-28",
+          "source": "w3c/did-resolution#420, case 28",
+          "section": "5.2",
+          "purpose": "The service parameter selects no service: SERVICE_NOT_FOUND.",
+          "didUrl": "did:test:i420-28/a?service=files",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-28/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "content": {
+              "$ref": "#/resolutionResults/did:test:i420-28/didDocument"
+            },
+            "errors": [
+              "DEREFERENCING_ERROR_SERVICE_NOT_FOUND"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-29",
+          "source": "w3c/did-resolution#420, case 29",
+          "section": "5.3",
+          "purpose": "The service parameter selects a root handler.",
+          "didUrl": "did:test:i420-29/a?service=files",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://files.example/a"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://files.example/a"
+            ]
+          }
+        },
+        {
+          "id": "i420-case-30",
+          "source": "w3c/did-resolution#420, case 30",
+          "section": "5.3",
+          "purpose": "The DID URL path does not match the selected service's path: SERVICE_PATH_MISMATCH.",
+          "didUrl": "did:test:i420-30/a?service=files",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "error": "DEREFERENCING_ERROR_SERVICE_PATH_MISMATCH"
+          },
+          "expectedIfPr421Merges": {
+            "error": "DEREFERENCING_ERROR_SERVICE_PATH_MISMATCH"
+          }
+        },
+        {
+          "id": "i420-case-31",
+          "source": "w3c/did-resolution#420, case 31",
+          "section": "5.3",
+          "purpose": "A selected service without a path is treated as having the path /.",
+          "didUrl": "did:test:i420-31/a?service=files",
+          "configuration": {
+            "fetch": false
+          },
+          "expected": {
+            "resourceUrls": [
+              "https://files.example/a"
+            ]
+          },
+          "expectedIfPr421Merges": {
+            "resourceUrls": [
+              "https://files.example/a"
+            ]
           }
         }
       ]

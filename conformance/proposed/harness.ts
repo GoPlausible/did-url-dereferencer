@@ -38,7 +38,9 @@ export interface ProposedCase {
   didUrl: string;
   expected: Json;
   note?: string;
-  configuration?: { promote?: string[]; relativeRef?: boolean; pathMatching?: "string" | "segment"; omitHandlers?: string[] };
+  configuration?: { promote?: string[]; relativeRef?: boolean; pathMatching?: "string" | "segment"; omitHandlers?: string[]; fetch?: boolean };
+  /** Informational: the expected result if w3c/did-resolution#421 merges. Not checked. */
+  expectedIfPr421Merges?: Json;
 }
 
 export interface ProposedGroup {
@@ -48,7 +50,11 @@ export interface ProposedGroup {
   cases: ProposedCase[];
 }
 
-export type SuiteResult = { content: unknown; resourceUrl?: string; errors: string[] } | { error: string };
+/**
+ * The PR #20 result shapes, plus `{ resourceUrls }` for a case run with fetching
+ * off: the resource URLs that would be requested, sorted.
+ */
+export type SuiteResult = { content: unknown; resourceUrl?: string; errors: string[] } | { error: string } | { resourceUrls: string[] };
 
 export interface CaseResult {
   group: string;
@@ -144,7 +150,7 @@ export function testStrategies(root: Json): { strategies: DereferenceOptions["st
 
 export function toSuiteResult(outcome: Outcome): SuiteResult {
   if (outcome.status === "failed") return { error: outcome.error.name };
-  if (outcome.status === "not-fetched") return { error: "NOT_FETCHED" };
+  if (outcome.status === "not-fetched") return { resourceUrls: [...outcome.resourceUrls].sort() };
   const result: { content: unknown; resourceUrl?: string; errors: string[] } = { content: outcome.content, errors: outcome.errors.map((e) => e.name) };
   if (outcome.resourceUrl !== undefined) result.resourceUrl = outcome.resourceUrl;
   return result;
@@ -161,6 +167,9 @@ const deepEqual = (a: unknown, b: unknown) => JSON.stringify(canonical(a)) === J
 export function matches(result: SuiteResult, expected: Json, root: Json): boolean {
   if (expected === null) return false;
   if (expected.oneOf) return expected.oneOf.some((alternative: Json) => matches(result, alternative, root));
+  if (expected.resourceUrls || "resourceUrls" in result) {
+    return "resourceUrls" in result && Array.isArray(expected.resourceUrls) && deepEqual(result.resourceUrls, [...expected.resourceUrls].sort());
+  }
   if ("error" in result || expected.error) return "error" in result && result.error === expected.error;
   if (expected.resourceUrl !== undefined) {
     const allowed: unknown[] = expected.resourceUrl.oneOf ?? [expected.resourceUrl];
@@ -188,7 +197,9 @@ export async function runProposed(fetchImpl?: typeof fetch): Promise<{ version: 
           ...(config.promote ? { promote: { parameters: config.promote } } : {}),
           ...(config.relativeRef !== undefined ? { relativeRef: config.relativeRef } : {}),
           ...(config.pathMatching ? { pathMatching: config.pathMatching } : {}),
-          ...(fetchImpl ? { fetch: { fetch: fetchImpl } } : {}),
+          ...(fetchImpl || config.fetch === false
+            ? { fetch: { ...(fetchImpl ? { fetch: fetchImpl } : {}), ...(config.fetch === false ? { enabled: false } : {}) } }
+            : {}),
         };
         const result = toSuiteResult(await dereference(c.didUrl, options));
         results.push({ group: group.id, id: c.id, mode, ok: matches(result, c.expected, root), result });

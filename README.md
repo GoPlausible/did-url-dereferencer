@@ -330,21 +330,26 @@ Results of the live run on 2026-12-09, against the suite's own fixture host:
 
 [conformance/proposed/](conformance/proposed/README.md) holds
 [did-urls.proposed.json](conformance/proposed/did-urls.proposed.json), version `0.2.0-proposed.1`, in the format of
-the draft suite, with 59 cases:
+the draft suite, with 90 cases:
 - **All 25 cases of the draft suite**, each ported to the current text with its purpose kept, plus its `%23` form as a
   negative case.
 - **33 more:** the risk analysis's proposed vectors that the current text can test, the remaining endpoint, strategy and
   error cases, the implementation choices documented above, and the URL-safety cases.
+- **The 31 path-handling cases of [w3c/did-resolution#420](https://github.com/w3c/did-resolution/issues/420)**, with the
+  result the current text gives and, for each, the result that open pull request
+  [w3c/did-resolution#421](https://github.com/w3c/did-resolution/pull/421) proposes.
 
 They are grouped by what decides the outcome:
 - **current-spec** (42): the spec text decides. Each case runs twice, with the literal text and with the checks of
   [D5](#d5), and both must give the expected outcome.
 - **implementation-policy** (8): the spec leaves it to the implementation; each case names the decision.
 - **hardening** (6): the checks of [D5](#d5) refuse what the literal text lets through.
+- **path-handling-issue-420** (31): the issue's cases under the exact text, run without fetching; their results under
+  #421 are recorded for when it merges.
 - **literal-text** (3): the same inputs under the exact text, which fetches outside the endpoint; reported to the WG as
   defects, not behaviour to require.
 
-Live run on 2026-12-10, against the draft suite's own fixture host: all 101 runs give the expected outcome.
+Live run on 2026-12-10, against the draft suite's own fixture host: all 132 runs give the expected outcome.
 `npm run conformance:proposed` repeats it; [test/proposed.test.ts](test/proposed.test.ts) checks the same offline.
 
 <a id="security"></a>
