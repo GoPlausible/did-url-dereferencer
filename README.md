@@ -70,7 +70,7 @@ npm run conformance    # the WG's draft vectors, over the network
 npm run conformance:proposed   # the proposed vectors (decision D30), over the network
 ```
 
-- **Where it runs:** the built library runs on Node.js 24.22.1 or later, on Cloudflare Workers and in browsers. In a
+- **Where it runs:** the built library runs on Node.js 24.24.0 or later, on Cloudflare Workers and in browsers. In a
   browser, set `fetch: { redirectMode: "follow" }` ([Security](#security)).
 - **Checked on 2026-12-10:** the built library ran under `wrangler dev` (workerd, without the `nodejs_compat` flag),
   in headless Chrome and on Node.js 24. In each, all 25 cases of the WG's draft suite gave the outcome the current spec
